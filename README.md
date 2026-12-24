@@ -2,9 +2,9 @@
 
 ## Systems of equations for expectiles
 
-[ExpectSEE](https://github.com/hcchuang/ExpectSEE) is an R package for the estimators in Chuang, Chuang, and Du (2026), *Estimating (High-Dimensional) Systems of Equations for Expectiles*. It estimates fixed-dimensional and sparse systems, accounts for contemporaneous dependence through generated residuals, and constructs impulse responses from the fitted system.
+[ExpectSEE](https://github.com/hcchuang/ExpectSEE) is an R package for the estimators in Chuang, Chuang, Du, and Li (2026), *Systems of Equations for Expectiles*. It estimates fixed-dimensional and sparse systems, accounts for contemporaneous dependence through generated residuals, and constructs impulse responses from the fitted system.
 
-[Download ExpectSEE 0.2.11](https://raw.githubusercontent.com/hcchuang/ExpectSEE/main/dist/ExpectSEE_0.2.11.tar.gz) · [View the example](inst/paper_example.R) · [Citation and contact](#citation-and-contact)
+[Paper](https://hcchuang.github.io/files/Systems_of_Equations_for_Expectiles.pdf) · [Slides](https://hcchuang.github.io/files/Systems_of_Equations_for_Expectiles_Slides.pdf) · [Download ExpectSEE 0.2.11](https://raw.githubusercontent.com/hcchuang/ExpectSEE/main/dist/ExpectSEE_0.2.11.tar.gz) · [View the example](inst/paper_example.R) · [Citation and contact](#citation-and-contact)
 
 ## Installation
 
@@ -66,14 +66,15 @@ The paper's fixed points are selected using additional search and verification c
 
 ## Citation and contact
 
-Chuang, Hui-Ching, O-Chia Chuang, and Zaichao Du (2026). *Estimating (High-Dimensional) Systems of Equations for Expectiles*. Working paper.
+Chuang, Hui-Ching, O-Chia Chuang, Zaichao Du, and Pei Li (2026). *Systems of Equations for Expectiles*. Working paper. [[paper]](https://hcchuang.github.io/files/Systems_of_Equations_for_Expectiles.pdf) [[slides]](https://hcchuang.github.io/files/Systems_of_Equations_for_Expectiles_Slides.pdf)
 
 ```bibtex
-@unpublished{ChuangChuangDu2026SEE,
-  author = {Chuang, Hui-Ching and Chuang, O-Chia and Du, Zaichao},
-  title = {Estimating (High-Dimensional) Systems of Equations for Expectiles},
+@unpublished{ChuangChuangDuLi2026SEE,
+  author = {Chuang, Hui-Ching and Chuang, O-Chia and Du, Zaichao and Li, Pei},
+  title = {Systems of Equations for Expectiles},
   year = {2026},
-  note = {Working paper}
+  note = {Working paper},
+  url = {https://hcchuang.github.io/files/Systems_of_Equations_for_Expectiles.pdf}
 }
 ```
 

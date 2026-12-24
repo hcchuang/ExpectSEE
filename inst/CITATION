@@ -2,10 +2,10 @@ citHeader("To cite the companion working paper, use:")
 
 bibentry(
   bibtype = "Unpublished",
-  title = "Estimating (High-Dimensional) Systems of Equations for Expectiles",
+  title = "Systems of Equations for Expectiles",
   author = c(person("Hui-Ching", "Chuang"), person("O-Chia", "Chuang"),
-             person("Zaichao", "Du")),
+             person("Zaichao", "Du"), person("Pei", "Li")),
   year = "2026",
   note = "Working paper",
-  url = "https://github.com/hcchuang/ExpectSEE"
+  url = "https://hcchuang.github.io/files/Systems_of_Equations_for_Expectiles.pdf"
 )
